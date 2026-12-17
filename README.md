@@ -40,8 +40,8 @@ lake build      # compile the site
 
 The site pins three things that must agree:
 
-- `lean-toolchain` — the Lean toolchain (currently `leanprover/lean4:v4.37.0-rc1`)
-- `lakefile.toml` — `verso` and `versowebcomponents`, both at the matching tag (`rev = "v4.37.0-rc1"`)
+- `lean-toolchain` — the Lean toolchain (currently `leanprover/lean4:v4.37.0`)
+- `lakefile.toml` — `verso` and `versowebcomponents`, both at the matching tag (`rev = "v4.37.0"`)
 - `lake-manifest.json` — the exact commits resolved by `lake update`
 
 Both Verso repositories publish a tag for every Lean release (`v4.34.0`,
